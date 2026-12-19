@@ -1,15 +1,16 @@
-# Bem-vindo ao meu perfil ✌️
+# Gabriel Cardoso | Desenvolvedor Full Stack
 
-Olá, sou Gabriel, formado em Sistemas de Informação pelo IFES - Campus de Cachoeiro de Itapemirim. Sou apaixonado por tecnologia e estou sempre buscando aprender e aprimorar minhas habilidades no desenvolvimento de sistemas web.
+Sou desenvolvedor Full Stack, formado em Sistemas de Informação pelo IFES. Desenvolvo aplicações web com foco em interfaces responsivas, acessíveis e escaláveis e em boas práticas de engenharia de software.
 
-## Sobre Mim
-- 💻 Estou constantemente explorando novas tecnologias.
-- 🎓 Cursando Sistemas de Informação.
-  
+Minha experiência abrange front-end e back-end: interfaces com React e Angular, modernização de aplicações legadas e construção de APIs com Node.js, Java e C#/.NET. Também atuo com PostgreSQL, arquitetura, testes e infraestrutura em nuvem.
+
+Atualmente, trabalho na migração de um sistema em uniGUI para React e na construção de um novo ERP, iniciado pelo módulo fiscal. Também desenvolvi uma ferramenta de SAC para atendimento.
+
+Integro ferramentas e agentes de IA ao meu fluxo de trabalho para apoiar a análise de código, a refatoração e a implementação, mantendo o foco na qualidade técnica e na manutenção do software.
+
 ## Estatísticas
 
 <div>
-  <img src="https://github-readme-stats.vercel.app/api?username=GNobroga&show_icons=true&theme=alguma-opcao-de-tema&icon_color=blue" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GNobroga&layout=compact&hide=html,css" />
 </div>
 
